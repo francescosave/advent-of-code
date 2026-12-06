@@ -6,7 +6,7 @@ People use them as a speed contest, interview prep, company training, university
 
 ## Year 2026
 
- - *Day 01* - [**Calorie Counting**](https://github.com/francescosave/advent-of-code/tree/main/2026/day_01_DastyShed/DastyShedC#)
+ - *Day 01* - [**Dasty Shed**](https://github.com/francescosave/advent-of-code/tree/main/2026/day_01_DastyShed)
  - *Day 02* - 
  - *Day 03* - 
  - *Day 04* - 
